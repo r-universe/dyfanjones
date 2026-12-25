@@ -20,6 +20,9 @@
 [submodule "heck"]
 	path = heck
 	url = https://github.com/DyfanJones/heck
+[submodule "hegel"]
+	path = hegel
+	url = https://github.com/DyfanJones/hegel-r
 [submodule "inih"]
 	path = inih
 	url = https://github.com/DyfanJones/inih
